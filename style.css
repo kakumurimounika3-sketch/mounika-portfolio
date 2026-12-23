@@ -917,3 +917,31 @@ footer {
     animation-duration: 0.01ms !important;
   }
 }
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.project-links a {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #7852c8;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.project-links a:hover {
+  background: #5e3ba8;
+  transform: translateY(-3px);
+}
+
+.project-card {
+  height: 100%;
+}
