@@ -1,128 +1,337 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Kakumuri Mounika, B.Tech CSE student specializing in AI and Machine Learning.">
   <title>Kakumuri Mounika | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <header>
-    <nav class="navbar">
-      <h2>Mounika</h2>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<header class="site-header">
+  <nav class="navbar container">
+    <h2 class="logo">Mounika<span>.</span></h2>
 
-  <section id="home" class="hero">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact" class="nav-contact">Contact</a></li>
+    </ul>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section id="home" class="hero container">
+
     <div class="hero-content">
+      <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
       <h1>Hi, I'm <span>Kakumuri Mounika</span></h1>
-      <h3>B.Tech Student | AI & Machine Learning</h3>
-      <p>
+
+      <h2>B.Tech Student | AI & Machine Learning</h2>
+
+      <p class="hero-text">
         Passionate about technology, programming, and building
         creative solutions through web development and AI.
+        Always excited to learn new technologies and improve my skills.
       </p>
-      <a href="#projects" class="btn">View My Projects</a>
+
+      <div class="hero-actions">
+        <a href="#projects" class="button primary">View My Projects →</a>
+        <a href="#contact" class="button secondary">Contact Me</a>
+      </div>
+
+      <div class="quick-info">
+        <span>● Open to learning opportunities</span>
+        <span>✦ AI & Web Development Enthusiast</span>
+      </div>
     </div>
-  </section>
 
-  <section id="about" class="section">
-    <h2>About Me</h2>
-    <p>
-      I am a B.Tech Computer Science student specializing in
-      Artificial Intelligence and Machine Learning at Prathyusha
-      Engineering College. I am interested in web development,
-      programming, and learning new technologies. I enjoy working
-      on projects that help me improve my technical and problem-solving skills.
-    </p>
-  </section>
+    <div class="hero-art">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
 
-  <section id="skills" class="section">
-    <h2>My Skills</h2>
-    <div class="skills-container">
-      <div class="skill">Python</div>
-      <div class="skill">JavaScript</div>
-      <div class="skill">HTML</div>
-      <div class="skill">CSS</div>
-      <div class="skill">SQL</div>
-      <div class="skill">AI & ML Fundamentals</div>
-      <div class="skill">Communication</div>
-      <div class="skill">Teamwork</div>
-      <div class="skill">Problem Solving</div>
+      <div class="profile-card">
+        <div class="avatar">M</div>
+        <p class="card-label">HELLO, I'M</p>
+        <h3>Mounika</h3>
+
+        <div class="mini-tags">
+          <span>Python</span>
+          <span>AI & ML</span>
+          <span>Web Dev</span>
+        </div>
+      </div>
+
+      <div class="float-chip chip-code">&lt;/&gt;</div>
+      <div class="float-chip chip-star">✦</div>
     </div>
+
   </section>
 
-  <section id="projects" class="section">
-    <h2>My Projects</h2>
+  <!-- ABOUT -->
+  <section id="about" class="section container">
+
+    <div class="section-heading">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2>About <span>Me</span></h2>
+    </div>
+
+    <div class="about-panel">
+      <div class="about-mark">01.</div>
+
+      <div>
+        <p>
+          I am a B.Tech Computer Science student specializing in
+          Artificial Intelligence and Machine Learning at Prathyusha
+          Engineering College.
+        </p>
+
+        <p>
+          I am interested in web development, programming, and learning
+          new technologies. I enjoy working on projects that help me
+          improve my technical and problem-solving skills.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section soft-section">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I KNOW</p>
+        <h2>My <span>Skills</span></h2>
+      </div>
+
+      <div class="skills-container">
+
+        <div class="skill-card">
+          <div class="skill-icon">Py</div>
+          <h3>Python</h3>
+          <p>Programming fundamentals</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">JS</div>
+          <h3>JavaScript</h3>
+          <p>Web interactivity</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">H</div>
+          <h3>HTML</h3>
+          <p>Web page structure</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">C</div>
+          <h3>CSS</h3>
+          <p>Web page styling</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">DB</div>
+          <h3>SQL</h3>
+          <p>Database fundamentals</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">AI</div>
+          <h3>AI & ML</h3>
+          <p>Fundamental concepts</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">Co</div>
+          <h3>Communication</h3>
+          <p>Effective communication</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">TW</div>
+          <h3>Teamwork</h3>
+          <p>Collaborative working</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">PS</div>
+          <h3>Problem Solving</h3>
+          <p>Logical thinking</p>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section container">
+
+    <div class="section-heading">
+      <p class="eyebrow">MY RECENT WORK</p>
+      <h2>My <span>Projects</span></h2>
+    </div>
 
     <div class="projects-container">
 
       <div class="project-card">
-        <h3>Women Support Portal</h3>
-        <p>
-          A web-based platform that provides women with useful
-          information about safety, government schemes, helplines,
-          and support resources.
-        </p>
-        <a href="https://women-support-portal-1-ip7i.onrender.com/"
-           target="_blank" rel="noreferrer">View Project</a>
+        <div class="project-top purple">
+          <span>01 / WEB DEVELOPMENT</span>
+          <span>✦</span>
+        </div>
+
+        <div class="project-content">
+          <h3>Women Support Portal</h3>
+
+          <p>
+            A web-based platform that provides women with useful
+            information about safety, government schemes, helplines,
+            and support resources.
+          </p>
+
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+          </div>
+
+          <a href="https://women-support-portal-1-ip7i.onrender.com/" target="_blank" rel="noreferrer">View Project ↗</a>
+        </div>
       </div>
 
       <div class="project-card">
-        <h3>Income & Expense Tracker</h3>
-        <p>
-          A web application developed using HTML, CSS, and JavaScript
-          to track income, expenses, balance, and savings.
-        </p>
+        <div class="project-top peach">
+          <span>02 / WEB APPLICATION</span>
+          <span>✦</span>
+        </div>
+
+        <div class="project-content">
+          <h3>Income & Expense Tracker</h3>
+
+          <p>
+            A web application developed using HTML, CSS, and JavaScript
+            to track income, expenses, balance, and savings.
+          </p>
+
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
       </div>
 
       <div class="project-card">
-        <h3>AI Chatbot Assistant</h3>
-        <p>
-          A chatbot interface designed to support user conversations
-          with features such as chat history and message interaction.
-        </p>
+        <div class="project-top mint">
+          <span>03 / AI PROJECT</span>
+          <span>✦</span>
+        </div>
+
+        <div class="project-content">
+          <h3>AI Chatbot Assistant</h3>
+
+          <p>
+            A chatbot interface designed to support user conversations
+            with chat history and message interaction features.
+          </p>
+
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Gemini AI</span>
+          </div>
+        </div>
       </div>
 
     </div>
+
   </section>
 
-  <section id="education" class="section">
-    <h2>Education</h2>
-    <div class="education-card">
-      <h3>Bachelor of Technology (B.Tech)</h3>
-      <p>Computer Science and Engineering</p>
-      <p>Specialization: Artificial Intelligence and Machine Learning</p>
-      <p>Prathyusha Engineering College</p>
+  <!-- EDUCATION -->
+  <section id="education" class="section soft-section">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+        <h2>My <span>Education</span></h2>
+      </div>
+
+      <div class="education-card">
+
+        <div class="edu-year">B.TECH</div>
+
+        <div>
+          <h3>Bachelor of Technology</h3>
+          <p>Computer Science and Engineering</p>
+          <p>Specialization: Artificial Intelligence and Machine Learning</p>
+          <p class="muted">Prathyusha Engineering College</p>
+        </div>
+
+      </div>
+
     </div>
+
   </section>
 
-  <section id="contact" class="section">
-    <h2>Contact Me</h2>
-    <p>Email: kakumurimounika3@gmail.com</p>
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section container">
 
-    <div class="social-links">
-      <a href="https://github.com/kakumurimounika3-sketch"
-         target="_blank" rel="noreferrer">GitHub ↗</a>
+    <div class="contact-box">
 
-      <a href="https://www.linkedin.com/in/kakumuri-mounika2007/"
-         target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      <p class="eyebrow">LET'S CONNECT</p>
+
+      <h2>Have an opportunity in mind?</h2>
+
+      <p>
+        Feel free to connect with me. I would love to learn,
+        collaborate, and grow.
+      </p>
+
+      <div class="contact-links">
+        <a href="mailto:kakumurimounika3@gmail.com">✉ Email Me</a>
+
+        <a href="https://github.com/kakumurimounika3-sketch" target="_blank" rel="noreferrer">GitHub ↗</a>
+
+        <a href="https://www.linkedin.com/in/kakumuri-mounika2007/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </div>
+
     </div>
+
   </section>
 
-  <footer>
+</main>
+
+<footer>
+  <div class="container footer-inner">
     <p>© 2026 Kakumuri Mounika. All Rights Reserved.</p>
-  </footer>
+    <p>Designed with care ♡</p>
+  </div>
+</footer>
 
-  <script src="script.js"></script>
+<script src="script.js"></script>
+
 </body>
 </html>
+```
