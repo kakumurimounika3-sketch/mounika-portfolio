@@ -1,113 +1,128 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Kakumuri Mounika, B.Tech CSE student specializing in AI and Machine Learning." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kakumuri Mounika | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav container">
-      <a class="brand" href="#home">M<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a class="nav-contact" href="#contact">Contact</a>
-      </div>
+
+  <header>
+    <nav class="navbar">
+      <h2>Mounika</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
   </header>
 
-  <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">HELLO, I'M</p>
-        <h1>Kakumuri <span>Mounika</span></h1>
-        <h2>B.Tech Student · AI &amp; Machine Learning</h2>
-        <p class="hero-text">An enthusiastic Computer Science student who enjoys building useful web applications, exploring technology, and learning through hands-on projects.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button secondary" href="#contact">Get in touch</a>
-        </div>
-        <div class="quick-info"><span>● Open to internship opportunities</span><span>⌁ India</span></div>
-      </div>
-      <div class="hero-art" aria-label="Decorative portfolio illustration">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="profile-card">
-          <div class="avatar">M</div>
-          <p class="card-label">BUILD · LEARN · GROW</p>
-          <h3>Turning ideas<br/>into projects.</h3>
-          <div class="mini-tags"><span>Web</span><span>Python</span><span>AI/ML</span></div>
-        </div>
-        <span class="float-chip chip-code">&lt;/&gt;</span><span class="float-chip chip-star">✦</span>
-      </div>
-    </section>
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hi, I'm <span>Kakumuri Mounika</span></h1>
+      <h3>B.Tech Student | AI & Machine Learning</h3>
+      <p>
+        Passionate about technology, programming, and building
+        creative solutions through web development and AI.
+      </p>
+      <a href="#projects" class="btn">View My Projects</a>
+    </div>
+  </section>
 
-    <section class="section container" id="about">
-      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious mind. <span>Growing skills.</span></h2></div>
-      <div class="about-panel">
-        <div class="about-mark">01</div>
-        <div><p>I am a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning. I am interested in software development and enjoy creating projects that help me strengthen my technical and problem-solving abilities.</p><p>I am looking for opportunities to learn from real-world work, collaborate with a team, and contribute with dedication.</p></div>
-      </div>
-    </section>
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I am a B.Tech Computer Science student specializing in
+      Artificial Intelligence and Machine Learning at Prathyusha
+      Engineering College. I am interested in web development,
+      programming, and learning new technologies. I enjoy working
+      on projects that help me improve my technical and problem-solving skills.
+    </p>
+  </section>
 
-    <section class="section soft-section" id="skills">
-      <div class="container">
-        <div class="section-heading"><p class="eyebrow">WHAT I WORK WITH</p><h2>My <span>skills</span></h2></div>
-        <div class="skills-grid">
-          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><p>Python · JavaScript · SQL</p></article>
-          <article class="skill-card"><div class="skill-icon">◇</div><h3>Web Development</h3><p>HTML · CSS · JavaScript</p></article>
-          <article class="skill-card"><div class="skill-icon">✧</div><h3>AI &amp; Machine Learning</h3><p>Fundamentals · Learning algorithms</p></article>
-          <article class="skill-card"><div class="skill-icon">↗</div><h3>Professional Skills</h3><p>Teamwork · Communication · Problem-solving</p></article>
-        </div>
-        <p class="small-note">Please keep only the skills and technologies you can confidently discuss in an interview.</p>
-      </div>
-    </section>
+  <section id="skills" class="section">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <div class="skill">Python</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">SQL</div>
+      <div class="skill">AI & ML Fundamentals</div>
+      <div class="skill">Communication</div>
+      <div class="skill">Teamwork</div>
+      <div class="skill">Problem Solving</div>
+    </div>
+  </section>
 
-    <section class="section container" id="projects">
-      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Projects I've <span>worked on</span></h2></div>
-      <div class="projects-grid">
-        <article class="project-card featured">
-          <div class="project-top purple"><span>01 / WEB APPLICATION</span><span>↗</span></div>
-          <div class="project-content"><h3>Women Support Portal</h3><p>A web portal designed to make women-related support resources, helplines, schemes, and support organizations easier to discover.</p><div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span></div><a href="https://women-support-portal-1-ip7i.onrender.com/" target="_blank" rel="noreferrer">View live project ↗</a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top peach"><span>02 / JAVASCRIPT</span><span>↗</span></div>
-          <div class="project-content"><h3>Income &amp; Expense Tracker</h3><p>A personal finance tracker to record income and expenses, view balances, filter transactions, and monitor a savings goal.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Local Storage</span></div><a href="https://github.com/kakumurimounika3-sketch" target="_blank" rel="noreferrer">GitHub profile ↗</a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top mint"><span>03 / WEB APPLICATION</span><span>↗</span></div>
-          <div class="project-content"><h3>AI Chatbot Assistant</h3><p>A chatbot interface concept with chat history, message interactions, and a clean user-friendly layout.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/kakumurimounika3-sketch" target="_blank" rel="noreferrer">GitHub profile ↗</a></div>
-        </article>
-      </div>
-      <p class="small-note">Add each project's direct GitHub repository link when it is ready. Replace the profile links above with repository links if available.</p>
-    </section>
+  <section id="projects" class="section">
+    <h2>My Projects</h2>
 
-    <section class="section soft-section" id="education">
-      <div class="container">
-        <div class="section-heading"><p class="eyebrow">MY BACKGROUND</p><h2><span>Education</span></h2></div>
-        <div class="education-card"><div class="edu-year">CURRENT</div><div><h3>Bachelor of Technology — Computer Science and Engineering</h3><p>Specialization: Artificial Intelligence and Machine Learning</p><p class="muted">Prathyusha Engineering College</p></div></div>
-      </div>
-    </section>
+    <div class="projects-container">
 
-    <section class="section container contact-section" id="contact">
-      <div class="contact-box">
-        <p class="eyebrow">LET'S CONNECT</p><h2>Have an opportunity<br/>or a project in mind?</h2>
-        <p>I'd be happy to connect, learn, and explore opportunities.</p>
-        <div class="contact-links">
-          <a href="mailto:your.email@example.com">Email me ↗</a>
-          <a href="https://github.com/kakumurimounika3-sketch" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-        </div>
-        <p class="edit-reminder">Before sharing: replace the sample email and LinkedIn link with your own details.</p>
+      <div class="project-card">
+        <h3>Women Support Portal</h3>
+        <p>
+          A web-based platform that provides women with useful
+          information about safety, government schemes, helplines,
+          and support resources.
+        </p>
+        <a href="https://women-support-portal-1-ip7i.onrender.com/"
+           target="_blank" rel="noreferrer">View Project</a>
       </div>
-    </section>
-  </main>
 
-  <footer><div class="container footer-inner"><span>© <span id="year"></span> Kakumuri Mounika</span><span>Designed with curiosity ✦</span></div></footer>
+      <div class="project-card">
+        <h3>Income & Expense Tracker</h3>
+        <p>
+          A web application developed using HTML, CSS, and JavaScript
+          to track income, expenses, balance, and savings.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>AI Chatbot Assistant</h3>
+        <p>
+          A chatbot interface designed to support user conversations
+          with features such as chat history and message interaction.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <h2>Education</h2>
+    <div class="education-card">
+      <h3>Bachelor of Technology (B.Tech)</h3>
+      <p>Computer Science and Engineering</p>
+      <p>Specialization: Artificial Intelligence and Machine Learning</p>
+      <p>Prathyusha Engineering College</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <p>Email: kakumurimounika3@gmail.com</p>
+
+    <div class="social-links">
+      <a href="https://github.com/kakumurimounika3-sketch"
+         target="_blank" rel="noreferrer">GitHub ↗</a>
+
+      <a href="https://www.linkedin.com/in/kakumuri-mounika2007/"
+         target="_blank" rel="noreferrer">LinkedIn ↗</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Kakumuri Mounika. All Rights Reserved.</p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
